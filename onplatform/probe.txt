@@ -1,0 +1,8 @@
+<!-- probe: first line is a comment -->
+Line two has trailing spaces   
+
+Line four after a blank line. Quotes: "double" and 'single'. Symbols: # * _ ` | < > & { }.
+Tab:	end
+Accents: café, naïve. Arrows: -> => .
+
+Last line, then one final newline.

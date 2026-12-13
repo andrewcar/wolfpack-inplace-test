@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (42)",
+  "changelog": "Fixture: a description without the Wolf only: start.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "onplatform/fixtures/nodesc/release.json",
+  "bytes": 4602,
+  "sha256": "962ff733fb32281fa5fd50a98ef15e95a1af63cde7269f4ec1cd6c76a5d893a6"
+}

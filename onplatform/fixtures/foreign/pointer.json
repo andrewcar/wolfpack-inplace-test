@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (40)",
+  "changelog": "Fixture: a release for another id root.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "onplatform/fixtures/foreign/release.json",
+  "bytes": 4761,
+  "sha256": "8adfaaac8581aeb9921686728df3ff0569477a07a68e519e5f5b5fa5feeac834"
+}

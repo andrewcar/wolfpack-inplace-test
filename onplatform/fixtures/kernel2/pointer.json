@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (39)",
+  "changelog": "Fixture: needs a newer kernel.",
+  "kernel": 1,
+  "minKernel": 2,
+  "release": "onplatform/fixtures/kernel2/release.json",
+  "bytes": 4743,
+  "sha256": "c1f4dd854659d1d8b8ed3e9a9a2461d298f3c85b3cd1408f32fd614662343828"
+}

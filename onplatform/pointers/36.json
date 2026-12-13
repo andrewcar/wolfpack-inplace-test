@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (36)",
+  "changelog": "Test release: calmer one-line status replies.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "core/releases/1.0.0-36/release.json",
+  "bytes": 4758,
+  "sha256": "66700734e9370813193966a493fada8e11b3694afc54f24933301921a2a5f50e"
+}

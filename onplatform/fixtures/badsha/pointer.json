@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (38)",
+  "changelog": "Fixture: one file does not match its checksum.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "onplatform/fixtures/badsha/release.json",
+  "bytes": 4759,
+  "sha256": "4a3da198223c90f219c3bce699057901f3831926a2ac902bd6cb51ea6471fc05"
+}

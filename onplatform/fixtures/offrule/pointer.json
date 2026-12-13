@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (41)",
+  "changelog": "Fixture: a live id that breaks the naming rule.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "onplatform/fixtures/offrule/release.json",
+  "bytes": 4750,
+  "sha256": "6caaf40a7722d084bfe0f5ba8155e5b8eff89b7d5066cfe06edc0c3af74b02c4"
+}

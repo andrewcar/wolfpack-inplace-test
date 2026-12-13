@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (35)",
+  "changelog": "Wolf now updates himself in place: one card, a checked download, a backup, and an automatic undo if anything fails. No more reinstalls.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "core/releases/1.0.0-35/release.json",
+  "bytes": 4848,
+  "sha256": "fc7a496abe4f9ea3da983bee454f33f83204c7d22336e958c2539e9398095e89"
+}

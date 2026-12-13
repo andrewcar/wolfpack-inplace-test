@@ -1,0 +1,10 @@
+{
+  "template": "Wolf core",
+  "version": "1.0.0 (37)",
+  "changelog": "Fixture: the smoke test must fail.",
+  "kernel": 1,
+  "minKernel": 1,
+  "release": "onplatform/fixtures/smoke/release.json",
+  "bytes": 4750,
+  "sha256": "f28be9aabeea1a7a4f5be9261e3912fcab07fdc165728f581ca9d51ae042af2b"
+}
